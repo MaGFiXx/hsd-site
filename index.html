@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HsD — Association Multigaming Esport</title>
+  <meta name="description" content="HsD, association multigaming loi 1901 depuis 2010. Sections casual et compétitives sur Apex, Call of Duty, League of Legends, Fortnite, Rocket League et plus. Rejoins-nous sur Discord." />
+  <meta name="theme-color" content="#0a0a12" />
+
+  <!-- Open Graph / réseaux sociaux -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="HsD — Association Multigaming Esport" />
+  <meta property="og:description" content="Association multigaming loi 1901 depuis 2010. Rejoins une communauté de +4900 joueurs." />
+  <meta property="og:locale" content="fr_FR" />
+
+  <link rel="icon" type="image/jpeg" href="logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ====== Phase de choix ====== -->
+  <div class="gate" id="gate">
+    <div class="gate__brand">
+      <img src="logo.jpg" alt="Logo HsD" />
+      <span class="gate__title">HsD</span>
+      <span class="gate__sub">Choisis ton univers</span>
+    </div>
+    <button class="gate__half gate__half--esport" data-target="esport">
+      <span class="gate__icon">🏆</span>
+      <span class="gate__name">Esport</span>
+      <span class="gate__desc">Équipes compétitives · coaching · tournois</span>
+      <span class="gate__go">Entrer →</span>
+    </button>
+    <button class="gate__half gate__half--fun" data-target="fun">
+      <span class="gate__icon">🎮</span>
+      <span class="gate__name">Fun</span>
+      <span class="gate__desc">Casual · soirées communautaires · chill</span>
+      <span class="gate__go">Entrer →</span>
+    </button>
+    <button class="gate__skip" id="gateSkip">Voir tout le site ↓</button>
+  </div>
+
+  <!-- ====== Navbar ====== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#accueil" class="brand" aria-label="HsD accueil">
+        <img class="brand__img" src="logo.jpg" alt="Logo HsD" />
+        <span class="brand__logo">HsD</span>
+        <span class="brand__tag">Multigaming</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#jeux">Nos jeux</a>
+        <a href="#esport">Esport</a>
+        <a href="#fun">Fun</a>
+        <a href="#reseaux">Réseaux</a>
+        <a class="btn btn--discord btn--sm" href="https://discord.gg/hsd" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.32 4.37A19.8 19.8 0 0 0 15.45 3c-.2.36-.44.85-.6 1.23a18.3 18.3 0 0 0-5.7 0C8.98 3.85 8.74 3.36 8.54 3a19.7 19.7 0 0 0-4.88 1.37C.55 9 0 13.5.27 17.96a19.9 19.9 0 0 0 6 3.04c.49-.66.92-1.36 1.29-2.1-.71-.27-1.39-.6-2.03-.99.17-.13.34-.26.5-.4a14.2 14.2 0 0 0 12.06 0c.16.14.33.27.5.4-.64.39-1.32.72-2.03.99.37.74.8 1.44 1.29 2.1a19.85 19.85 0 0 0 6-3.04c.32-5.17-.54-9.63-3.32-13.59ZM8.02 15.22c-1.18 0-2.15-1.08-2.15-2.41 0-1.33.95-2.42 2.15-2.42 1.2 0 2.17 1.1 2.15 2.42 0 1.33-.95 2.41-2.15 2.41Zm7.96 0c-1.18 0-2.15-1.08-2.15-2.41 0-1.33.95-2.42 2.15-2.42 1.2 0 2.17 1.1 2.15 2.42 0 1.33-.94 2.41-2.15 2.41Z"/></svg>
+          Discord
+        </a>
+      </nav>
+
+      <button class="nav__burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ====== Hero ====== -->
+  <section class="hero" id="accueil">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <p class="hero__eyebrow">Association multigaming · Loi 1901 · Depuis 2010</p>
+      <h1 class="hero__title">
+        Bienvenue chez <span class="grad">HsD</span>
+      </h1>
+      <p class="hero__sub">
+        Une communauté française d'esport et de gaming pour tous les niveaux.
+        Casual ou compétitif, viens jouer, progresser et représenter nos couleurs.
+      </p>
+      <div class="hero__cta">
+        <a class="btn btn--discord" href="https://discord.gg/hsd" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.32 4.37A19.8 19.8 0 0 0 15.45 3c-.2.36-.44.85-.6 1.23a18.3 18.3 0 0 0-5.7 0C8.98 3.85 8.74 3.36 8.54 3a19.7 19.7 0 0 0-4.88 1.37C.55 9 0 13.5.27 17.96a19.9 19.9 0 0 0 6 3.04c.49-.66.92-1.36 1.29-2.1-.71-.27-1.39-.6-2.03-.99.17-.13.34-.26.5-.4a14.2 14.2 0 0 0 12.06 0c.16.14.33.27.5.4-.64.39-1.32.72-2.03.99.37.74.8 1.44 1.29 2.1a19.85 19.85 0 0 0 6-3.04c.32-5.17-.54-9.63-3.32-13.59Z"/></svg>
+          Rejoindre le Discord
+        </a>
+        <a class="btn btn--ghost" href="#jeux">Découvrir nos jeux</a>
+      </div>
+
+      <div class="hero__stats">
+        <div class="stat"><span class="stat__num" data-stat="membres" data-count="4950">0</span><span class="stat__label">membres</span><span class="stat__online" id="onlineCount" hidden></span></div>
+        <div class="stat"><span class="stat__num" data-count="2010" data-raw="1">2010</span><span class="stat__label">depuis</span></div>
+        <div class="stat"><span class="stat__num" data-count="6">0</span><span class="stat__label">jeux phares</span></div>
+        <div class="stat"><span class="stat__num" data-count="100" data-suffix="%">0</span><span class="stat__label">passion</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== À propos ====== -->
+  <section class="section" id="apropos">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="kicker">Qui sommes-nous</span>
+        <h2>L'association <span class="grad">HsD</span></h2>
+      </div>
+      <div class="about">
+        <div class="about__text reveal">
+          <p>
+            HsD est une <strong>association multigaming sous loi 1901</strong>, active depuis
+            <strong>2010</strong>. Notre objectif : rassembler des joueuses et joueurs autour
+            d'une même passion, dans une ambiance saine, conviviale et compétitive.
+          </p>
+          <p>
+            Que tu joues pour le fun ou que tu vises le haut niveau, HsD t'accueille.
+            Nous proposons des sections <strong>casual</strong> et <strong>compétitives</strong>,
+            encadrées par des managers et coachs expérimentés, avec des tournois et events
+            tout au long de l'année.
+          </p>
+          <ul class="about__points">
+            <li><i></i> Recrutement ouvert toute l'année</li>
+            <li><i></i> Encadrement par des coachs &amp; managers</li>
+            <li><i></i> Tournois, scrims et events réguliers</li>
+            <li><i></i> Communauté bienveillante de +4900 membres</li>
+          </ul>
+        </div>
+        <div class="about__cards about__cards--duo">
+          <a href="#esport" class="mini mini--duo mini--esport reveal">
+            <span class="mini__ic">🏆</span><h3>Esport</h3>
+            <p>Équipes, coaching, scrims et tournois — la compétition encadrée.</p>
+            <span class="mini__link">Découvrir →</span>
+          </a>
+          <a href="#fun" class="mini mini--duo mini--fun reveal">
+            <span class="mini__ic">🎮</span><h3>Fun</h3>
+            <p>Casual, soirées communautaires et bonne ambiance toute l'année.</p>
+            <span class="mini__link">Découvrir →</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Jeux ====== -->
+  <section class="section section--alt" id="jeux">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="kicker">Nos divisions</span>
+        <h2>Les jeux <span class="grad">HsD</span></h2>
+        <p class="section__lead">Nos sections actives, du FPS au MOBA en passant par le sport et le battle royale.</p>
+      </div>
+      <div class="games">
+        <article class="game reveal"><span class="game__badge">FPS</span><h3>Apex Legends</h3><p>Battle royale tactique en escouade.</p></article>
+        <article class="game reveal"><span class="game__badge">FPS</span><h3>Call of Duty</h3><p>Black Ops 6 &amp; Warzone.</p></article>
+        <article class="game reveal"><span class="game__badge">MOBA</span><h3>League of Legends</h3><p>5v5 sur la Faille de l'invocateur.</p></article>
+        <article class="game reveal"><span class="game__badge">Battle Royale</span><h3>Fortnite</h3><p>Build &amp; fight au sommet.</p></article>
+        <article class="game reveal"><span class="game__badge">Sport</span><h3>Rocket League</h3><p>Foot-voitures à haute vitesse.</p></article>
+        <article class="game reveal"><span class="game__badge">Extraction</span><h3>ARC Raiders</h3><p>Shooter d'extraction face aux machines.</p></article>
+        <article class="game game--more reveal"><span class="game__badge">+</span><h3>Et plus encore</h3><p>De nouvelles sections ouvrent régulièrement.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Partie Esport ====== -->
+  <section class="section" id="esport">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="kicker">🏆 Compétition</span>
+        <h2>La partie <span class="grad">Esport</span></h2>
+        <p class="section__lead">Pour celles et ceux qui veulent performer, progresser et représenter HsD en compétition.</p>
+      </div>
+      <div class="features">
+        <div class="feature reveal"><div class="feature__n">01</div><h3>Équipes &amp; rosters</h3><p>Des équipes encadrées par des managers et coachs expérimentés sur nos jeux phares.</p></div>
+        <div class="feature reveal"><div class="feature__n">02</div><h3>Coaching &amp; progression</h3><p>Programmes d'entraînement et suivi individuel pour passer au niveau supérieur.</p></div>
+        <div class="feature reveal"><div class="feature__n">03</div><h3>Scrims &amp; tournois</h3><p>Matchs d'entraînement et compétitions officielles tout au long de l'année.</p></div>
+        <div class="feature reveal"><div class="feature__n">04</div><h3>Recrutement ouvert</h3><p>Tryouts toute l'année : montre ton niveau et intègre un roster compétitif.</p></div>
+      </div>
+      <div class="section__cta reveal">
+        <a class="btn btn--discord" href="https://discord.gg/hsd" target="_blank" rel="noopener">Rejoindre la compétition</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Partie Fun ====== -->
+  <section class="section section--alt section--fun" id="fun">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="kicker kicker--fun">🎮 Communauté</span>
+        <h2>La partie <span class="grad-white">Fun</span></h2>
+        <p class="section__lead">Pour jouer entre potes, sans pression et dans la bonne humeur. Le rank, on s'en fiche.</p>
+      </div>
+      <div class="features features--fun">
+        <div class="feature reveal"><div class="feature__n">01</div><h3>Casual sans pression</h3><p>Joue pour le plaisir, sans objectif de rank ni obligation de présence.</p></div>
+        <div class="feature reveal"><div class="feature__n">02</div><h3>Soirées communautaires</h3><p>Soirées jeux, mini-jeux et events réguliers avec toute la commu.</p></div>
+        <div class="feature reveal"><div class="feature__n">03</div><h3>Vocs publics</h3><p>Des salons vocaux ouverts à toute heure pour jouer et discuter.</p></div>
+        <div class="feature reveal"><div class="feature__n">04</div><h3>Twitch &amp; contenu</h3><p>Suis les lives de la communauté et participe aux events en direct.</p></div>
+      </div>
+      <div class="section__cta reveal">
+        <a class="btn btn--ghost" href="https://discord.gg/hsd" target="_blank" rel="noopener">Rejoindre la commu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CTA Discord ====== -->
+  <section class="join">
+    <div class="container join__inner reveal">
+      <h2>Prêt à rejoindre <span class="grad">HsD</span> ?</h2>
+      <p>Le recrutement est ouvert toute l'année. Rejoins le serveur, choisis ta section et lance-toi.</p>
+      <a class="btn btn--discord btn--lg" href="https://discord.gg/hsd" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M20.32 4.37A19.8 19.8 0 0 0 15.45 3c-.2.36-.44.85-.6 1.23a18.3 18.3 0 0 0-5.7 0C8.98 3.85 8.74 3.36 8.54 3a19.7 19.7 0 0 0-4.88 1.37C.55 9 0 13.5.27 17.96a19.9 19.9 0 0 0 6 3.04c.49-.66.92-1.36 1.29-2.1-.71-.27-1.39-.6-2.03-.99.17-.13.34-.26.5-.4a14.2 14.2 0 0 0 12.06 0c.16.14.33.27.5.4-.64.39-1.32.72-2.03.99.37.74.8 1.44 1.29 2.1a19.85 19.85 0 0 0 6-3.04c.32-5.17-.54-9.63-3.32-13.59Z"/></svg>
+        Rejoindre le Discord
+      </a>
+    </div>
+  </section>
+
+  <!-- ====== Réseaux ====== -->
+  <section class="section section--alt" id="reseaux">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="kicker">Suis-nous</span>
+        <h2>Nos <span class="grad">réseaux</span></h2>
+      </div>
+      <div class="socials">
+        <a class="social social--discord reveal" href="https://discord.gg/hsd" target="_blank" rel="noopener">
+          <span class="social__ic">
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M20.32 4.37A19.8 19.8 0 0 0 15.45 3c-.2.36-.44.85-.6 1.23a18.3 18.3 0 0 0-5.7 0C8.98 3.85 8.74 3.36 8.54 3a19.7 19.7 0 0 0-4.88 1.37C.55 9 0 13.5.27 17.96a19.9 19.9 0 0 0 6 3.04c.49-.66.92-1.36 1.29-2.1-.71-.27-1.39-.6-2.03-.99.17-.13.34-.26.5-.4a14.2 14.2 0 0 0 12.06 0c.16.14.33.27.5.4-.64.39-1.32.72-2.03.99.37.74.8 1.44 1.29 2.1a19.85 19.85 0 0 0 6-3.04c.32-5.17-.54-9.63-3.32-13.59ZM8.02 15.22c-1.18 0-2.15-1.08-2.15-2.41 0-1.33.95-2.42 2.15-2.42 1.2 0 2.17 1.1 2.15 2.42 0 1.33-.95 2.41-2.15 2.41Zm7.96 0c-1.18 0-2.15-1.08-2.15-2.41 0-1.33.95-2.42 2.15-2.42 1.2 0 2.17 1.1 2.15 2.42 0 1.33-.94 2.41-2.15 2.41Z"/></svg>
+          </span>
+          <span class="social__txt"><strong>Discord</strong><span>Rejoins le serveur</span></span>
+          <span class="social__arrow">→</span>
+        </a>
+        <a class="social social--x reveal" href="https://x.com/Team_HsD" target="_blank" rel="noopener">
+          <span class="social__ic">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M18.9 1.5h3.68l-8.04 9.19L24 22.5h-7.4l-5.8-7.58-6.63 7.58H.49l8.6-9.83L0 1.5h7.59l5.24 6.93L18.9 1.5Zm-1.29 18.8h2.04L6.49 3.6H4.3l13.31 16.7Z"/></svg>
+          </span>
+          <span class="social__txt"><strong>X / Twitter</strong><span>@Team_HsD</span></span>
+          <span class="social__arrow">→</span>
+        </a>
+        <a class="social social--fb reveal" href="https://www.facebook.com/AssociationHsD/?locale=fr_FR" target="_blank" rel="noopener">
+          <span class="social__ic">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6 4.39 10.97 10.13 11.85v-8.38H7.08v-3.47h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.96h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.47h-2.8v8.38C19.61 23.04 24 18.07 24 12.07Z"/></svg>
+          </span>
+          <span class="social__txt"><strong>Facebook</strong><span>Association HsD</span></span>
+          <span class="social__arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Footer ====== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img class="brand__img" src="logo.jpg" alt="" />
+        <span class="brand__logo">HsD</span>
+        <p>Association multigaming loi 1901 · depuis 2010</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#esport">Esport</a>
+        <a href="#fun">Fun</a>
+        <a href="#reseaux">Réseaux</a>
+      </nav>
+      <div class="footer__social">
+        <a href="https://discord.gg/hsd" target="_blank" rel="noopener" aria-label="Discord"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M20.32 4.37A19.8 19.8 0 0 0 15.45 3c-.2.36-.44.85-.6 1.23a18.3 18.3 0 0 0-5.7 0C8.98 3.85 8.74 3.36 8.54 3a19.7 19.7 0 0 0-4.88 1.37C.55 9 0 13.5.27 17.96a19.9 19.9 0 0 0 6 3.04c.49-.66.92-1.36 1.29-2.1-.71-.27-1.39-.6-2.03-.99.17-.13.34-.26.5-.4a14.2 14.2 0 0 0 12.06 0c.16.14.33.27.5.4-.64.39-1.32.72-2.03.99.37.74.8 1.44 1.29 2.1a19.85 19.85 0 0 0 6-3.04c.32-5.17-.54-9.63-3.32-13.59Z"/></svg></a>
+        <a href="https://x.com/Team_HsD" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M18.9 1.5h3.68l-8.04 9.19L24 22.5h-7.4l-5.8-7.58-6.63 7.58H.49l8.6-9.83L0 1.5h7.59l5.24 6.93L18.9 1.5Zm-1.29 18.8h2.04L6.49 3.6H4.3l13.31 16.7Z"/></svg></a>
+        <a href="https://www.facebook.com/AssociationHsD/?locale=fr_FR" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6 4.39 10.97 10.13 11.85v-8.38H7.08v-3.47h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.96h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.47h-2.8v8.38C19.61 23.04 24 18.07 24 12.07Z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <span>© <span id="year">2026</span> HsD — Tous droits réservés.</span>
+      <span>Fait avec passion par la communauté ❤️</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
